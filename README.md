@@ -4,6 +4,8 @@
 
 It runs in Claude Code. The agents work without any other tool and write drafts; connect GTM GOAT and Research Agent to let them find companies, send and read replies.
 
+<img src="docs/bilder/engine.gif" width="480" alt="Sample week: website, CRM and replies go to a master agent, six agents write drafts, a human approves them. Numbers are invented.">
+
 ## Start here
 
 1. **Sign up for GTM GOAT** on the Free plan (2,000 credits): [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)

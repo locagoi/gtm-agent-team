@@ -2,6 +2,10 @@
 
 # GTM Agent Team: 22 KI-Mitarbeiter für Vertrieb und Marketing
 
+<img src="docs/bilder/engine.de.gif" width="480" alt="Beispielwoche: Website, CRM und Antworten gehen an einen Master-Agenten, sechs Agenten schreiben Entwürfe, ein Mensch gibt sie frei. Die Zahlen sind erfunden.">
+
+**Ohne Claude Code?** Nimm den [Gesprächsplan auf einer Handyseite](docs/gespraechsplan.de.md): fünf Minuten, Zettel genügt.
+
 ## Startweg
 
 1. **Bei GTM GOAT registrieren**, Free-Plan mit 2.000 Credits: [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)
