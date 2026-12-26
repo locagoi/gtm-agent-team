@@ -15,7 +15,7 @@ Fragen:
 - Bis wann müsste sich etwas ändern?
 Unser Satz: Ein Satz, erst wenn das Problem auf dem Tisch liegt.
 Einwand, der kommt: … → Gegenfrage: …
-Zusage, um die ich bitte:
+Zusage, um die ich bitte (z. B. zweiter Termin):
 Nächster Schritt mit Datum:
 ```
 
@@ -41,10 +41,10 @@ Nächster Schritt: Konzeptgespräch bis zum 28.11.
 
 ## Lieber ausfüllen lassen?
 
-Füge das in deinen KI-Chat ein, darunter die Mails und Notizen zum Kunden. Lass Namen und vertrauliche Angaben weg, wenn der Dienst dafür nicht freigegeben ist.
+Kopiere zuerst die leere Vorlage von oben in deinen KI-Chat, dann diesen Text, darunter die Mails und Notizen zum Kunden. Lass Namen und vertrauliche Angaben weg, wenn der Dienst dafür nicht freigegeben ist.
 
 ```
-Fülle den Gesprächsplan aus. Nutze nur, was unten steht. Was fehlt, markierst du als „unbekannt“.
+Fülle die Vorlage oben aus. Nutze nur, was unten steht. Was fehlt, markierst du als „unbekannt“.
 Frag nichts, was der Kunde schon beantwortet hat. Nicht länger als eine Handyseite.
 ```
 
