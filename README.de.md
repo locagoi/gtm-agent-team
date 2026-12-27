@@ -6,34 +6,9 @@
 
 **Ohne Claude Code?** Nimm den [Gesprächsplan auf einer Handyseite](docs/gespraechsplan.de.md): fünf Minuten, Zettel genügt.
 
-## Startweg
-
-1. **Bei GTM GOAT registrieren**, Free-Plan mit 2.000 Credits: [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)
-2. **Agent verbinden.** Die Anmeldung läuft beim ersten Aufruf per OAuth im Browser. Clients ohne OAuth nutzen den Workspace-Schlüssel aus **Erweiterungen** in der Web-App ([Doku](https://www.cegtec.net/gtm-goat/docs/?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)).
-
-   **Claude Code**
-   ```bash
-   claude mcp add --transport http gtm-goat https://app.cegtec.net/api/mcp
-   ```
-   **Codex** (`~/.codex/config.toml`)
-   ```toml
-   [mcp_servers.gtm-goat]
-   url = "https://app.cegtec.net/api/mcp"
-   ```
-   **Cursor** (`~/.cursor/mcp.json` oder `.cursor/mcp.json`)
-   ```json
-   { "mcpServers": { "gtm-goat": { "url": "https://app.cegtec.net/api/mcp" } } }
-   ```
-3. **Optional: Research Agent** für Firmenlisten, Kontakte und Anreicherung: Registrierung auf [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team) (400 Credits bei der Registrierung), Anbindung wie in [lead-research-skills](https://github.com/cegtec/lead-research-skills) beschrieben.
-4. **Erster Befehl:** dieses Repo klonen, im Agenten öffnen und `/setup` ausführen (siehe unten).
-
-Das ist die Agenten-Hierarchie, mit der wir unseren Vertrieb und unser Marketing betreiben. Ein Master-Agent und 21 Fach-Agenten in fünf Teams, für Claude Code. Agenten, Skills und Doku sind englisch, diese README ist die deutsche Fassung.
-
-Kein Prompt-Paket: Fast jede Regel darin steht mit ihrem Warum da, weil vorher etwas schiefgegangen ist. Das Warum steht jeweils dabei (`docs/regeln.md`).
-
 ## Die ersten 15 Minuten
 
-Du brauchst nur Claude Code. Kein CRM, kein Werkzeug, kein Konto.
+Du brauchst nur Claude Code. Kein CRM, kein weiteres Werkzeug, kein weiteres Konto.
 
 ```bash
 git clone https://github.com/locagoi/gtm-agent-team.git
@@ -62,25 +37,27 @@ Ab dem nächsten Morgen: `/morning-briefing`. Jeden Montag: `/weekly-plan`.
 
 Ohne angebundene Werkzeuge verschickst du von Hand. Die Agenten schreiben, prüfen und rechnen. Wie ein fertiges Ergebnis aussieht: [`docs/beispiele/`](docs/beispiele/).
 
-## Zuerst: Die Agenten führen sich selbst und lernen selbst
+Das ist die Agenten-Hierarchie, mit der wir unseren Vertrieb und unser Marketing betreiben. Ein Master-Agent und 21 Fach-Agenten in fünf Teams, für Claude Code. Agenten, Skills und Doku sind englisch, diese README ist die deutsche Fassung.
 
-Einzelne Prompts und Skills sind nicht mehr der Hebel. Der Hebel ist, dass Agenten zusammenarbeiten und dazulernen. Darum geht es in diesem Repository vor allem anderen.
+Kein Prompt-Paket: Fast jede Regel darin steht mit ihrem Warum da, weil vorher etwas schiefgegangen ist. Das Warum steht jeweils dabei (`docs/regeln.md`).
 
-**Sie managen sich untereinander selbst.**
-- Der Master-Agent schreibt Aufträge auf ein gemeinsames Board. Jeder Agent holt sich seine Aufträge dort selbst ab.
-- Jeder Agent meldet sein Ergebnis mit Belegen zurück.
-- Bevor etwas live geht, prüft ein anderer Agent die Arbeit. Niemand prüft sich selbst.
-- Hängt ein Agent, merkt es ein anderer und stößt ihn neu an. Alle zwei Stunden prüft ein Kontroll-Agent, ob alles läuft.
-- Zu dir kommt nur, was Geld kostet oder eine echte Entscheidung braucht: Geld, Recht, Erstversand, Löschen, Skalieren.
+## Wie das Team arbeitet
 
-**Sie trainieren sich selbst über Feedback-Loops.**
-- Jeder Agent hat eine Kennzahl, ein Ziel und einen Prüfrhythmus. Er misst selbst, testet Varianten und behält, was wirkt.
-- Jede Freigabe und jede Korrektur von dir ist ein Signal, das zurückfließt.
-- Entwürfe übernehmen deinen Stil aus den Nachrichten, die du selbst geschrieben oder geändert hast.
-- Eine Erkenntnis wird erst zur Regel, wenn Zahlen sie belegen.
-- Was wirkt, wird skaliert. Was nicht wirkt, wird gestoppt.
+Ein einzelner Prompt liefert einen Text. Hier arbeiten mehrere Rollen an einem gemeinsamen Board und prüfen sich gegenseitig.
 
-Wie das genau funktioniert: [`docs/autonomie.md`](docs/autonomie.md), [`docs/lernen.md`](docs/lernen.md), [`docs/zusammenarbeit.md`](docs/zusammenarbeit.md).
+**Aufträge und Prüfung**
+- Der Master-Agent schreibt Aufträge auf ein gemeinsames Board. Jede Rolle bearbeitet ihre eigenen.
+- Jede Rolle meldet ihr Ergebnis mit Belegen zurück.
+- Bevor etwas live geht, prüft eine andere Rolle die Arbeit. Niemand prüft sich selbst.
+- Richtest du den Rhythmus ein, prüft ein Kontroll-Agent alle zwei Stunden, ob etwas hängt.
+- Zu dir kommt, was Geld kostet oder eine echte Entscheidung braucht: Geld, Recht, Erstversand, Löschen, Skalieren.
+
+**Verbessern mit Belegen**
+- Jede Rolle hat eine Kennzahl, ein Ziel und einen Prüfrhythmus. Sie vergleicht Varianten und schlägt vor, was bleibt.
+- Deine Freigaben und Korrekturen werden notiert, damit spätere Entwürfe sie berücksichtigen.
+- Eine Erkenntnis wird erst zur Regel, wenn Zahlen sie belegen. Sonst steht dort „unklar, n zu klein“.
+
+Im Einzelnen: [`docs/autonomie.md`](docs/autonomie.md), [`docs/lernen.md`](docs/lernen.md), [`docs/zusammenarbeit.md`](docs/zusammenarbeit.md).
 
 ## Brain und Loops
 
@@ -155,7 +132,29 @@ Der Master-Agent macht daraus Kennzahl, Ausgangswert, Ziel und Prüfdatum, verte
 
 **Ohne angebundene Werkzeuge bleibt alles Entwurf.** Die Agenten schreiben dann Dateien, die du von Hand weiterträgst. Mit CRM, Postfach, Kalender, LinkedIn-Werkzeug und Datenquelle lesen sie selbst nach, buchen und messen. Welcher Agent was braucht: [`docs/werkzeuge.md`](docs/werkzeuge.md).
 
-Ohne eigene Tools? Optional mit dem CegTec MCP verbinden ([Doku](https://www.cegtec.net/gtm-goat/docs/)). Das Repository funktioniert auch komplett ohne.
+Ohne eigene Tools? Optional mit GTM GOAT verbinden, siehe unten. Das Repository funktioniert auch komplett ohne.
+
+## Mit GTM GOAT verbinden (optional)
+
+*Alles darüber funktioniert ohne diesen Abschnitt.*
+
+1. **Bei GTM GOAT registrieren**, Free-Plan mit 2.000 Credits: [app.cegtec.net/register](https://app.cegtec.net/register?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)
+2. **Agent verbinden.** Die Anmeldung läuft beim ersten Aufruf per OAuth im Browser. Clients ohne OAuth nutzen den Workspace-Schlüssel aus **Erweiterungen** in der Web-App ([Doku](https://www.cegtec.net/gtm-goat/docs/?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team)).
+
+   **Claude Code**
+   ```bash
+   claude mcp add --transport http gtm-goat https://app.cegtec.net/api/mcp
+   ```
+   **Codex** (`~/.codex/config.toml`)
+   ```toml
+   [mcp_servers.gtm-goat]
+   url = "https://app.cegtec.net/api/mcp"
+   ```
+   **Cursor** (`~/.cursor/mcp.json` oder `.cursor/mcp.json`)
+   ```json
+   { "mcpServers": { "gtm-goat": { "url": "https://app.cegtec.net/api/mcp" } } }
+   ```
+3. **Optional: Research Agent** für Firmenlisten, Kontakte und Anreicherung: Registrierung auf [research-agent.net](https://research-agent.net/?utm_source=github&utm_medium=repo&utm_campaign=gtm-agent-team) (400 Credits bei der Registrierung), Anbindung wie in [lead-research-skills](https://github.com/cegtec/lead-research-skills) beschrieben.
 
 ## Werkzeugkästen anschließen (Plug in the toolkits)
 
