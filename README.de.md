@@ -4,6 +4,8 @@
 
 <img src="docs/bilder/engine.de.gif" width="480" alt="Beispielwoche: Website, CRM und Antworten gehen an einen Master-Agenten, sechs Agenten schreiben Entwürfe, ein Mensch gibt sie frei. Die Zahlen sind erfunden.">
 
+**Zum Mitnehmen:** [Dein Vertriebsteam für Claude 2027 (PDF, 6 Seiten)](docs/pdf/Dein-Vertriebsteam-fuer-Claude-2027.pdf), alle 22 Agenten mit einem Satz zum Nachsprechen.
+
 **Ohne Claude Code?** Nimm den [Gesprächsplan auf einer Handyseite](docs/gespraechsplan.de.md): fünf Minuten, Zettel genügt.
 
 ## Die ersten 15 Minuten
